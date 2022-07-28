@@ -2,12 +2,12 @@
 
 
 
-1.Mock Up Design
-2.Story Boarding
-3.Recycler Adapter 
-4.Details Activity
-5.Unit Testing
-6.Javadoc Creation
+1. Mock Up Design
+2. Story Boarding
+3. Recycler Adapter 
+4. Details Activity
+5. Unit Testing
+6. Javadoc Creation
 
 
 [MD Raisul Islam Rony](https://github.com/Raisul-Islam-Rony)
